@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["P25LYH676G.com.humaidalkaabi.journey"],
+        "components": [
+          { "/": "/questway/duel*" },
+          { "/": "/questway/torch*" }
+        ]
+      }
+    ]
+  }
+}
